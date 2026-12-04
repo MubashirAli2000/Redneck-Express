@@ -159,7 +159,17 @@
       display: block;
     }
   </style>
-<style id="custom-layout-overrides">.container-main { max-width: 1760px !important; margin-left: auto !important; margin-right: auto !important; width: 100% !important; padding-left: 15px !important; padding-right: 15px !important; } @media (min-width: 768px) and (max-width: 1023px) { .container-main { padding-left: 20px !important; padding-right: 20px !important; } } @media (min-width: 1024px) { .container-main { padding-left: 32px !important; padding-right: 32px !important; } } #home h1 { font-size: 30px !important; line-height: 1.12 !important; color: #ffffff !important; text-shadow: 0 2px 16px rgba(0, 0, 0, 0.65); } @media (min-width: 768px) and (max-width: 1023px) { #home h1 { font-size: 40px !important; line-height: 1.12 !important; } } @media (min-width: 1024px) { #home h1 { font-size: 52px !important; line-height: 1.12 !important; } } #home > picture > img { object-position: right center; }</style></head>
+<style id="custom-layout-overrides">.container-main { max-width: 1760px !important; margin-left: auto !important; margin-right: auto !important; width: 100% !important; padding-left: 15px !important; padding-right: 15px !important; } @media (min-width: 768px) and (max-width: 1023px) { .container-main { padding-left: 20px !important; padding-right: 20px !important; } } @media (min-width: 1024px) { .container-main { padding-left: 32px !important; padding-right: 32px !important; } } #home h1 { font-size: 30px !important; line-height: 1.12 !important; color: #ffffff !important; text-shadow: 0 2px 16px rgba(0, 0, 0, 0.65); } @media (min-width: 768px) and (max-width: 1023px) { #home h1 { font-size: 40px !important; line-height: 1.12 !important; } } @media (min-width: 1024px) { #home h1 { font-size: 52px !important; line-height: 1.12 !important; } } #home > picture > img { object-position: right center; }</style><style id="mobile-sidebar-styles">
+#menu-overlay{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+#mobile-menu{position:fixed;top:0;right:0;bottom:0;z-index:100;width:80%;box-sizing:border-box;display:flex;flex-direction:column;background:#141415;overflow-y:auto;overscroll-behavior:contain;transform:translateX(100%);visibility:hidden;transition:transform .3s ease,visibility .3s}
+#mobile-menu.is-open{transform:translateX(0);visibility:visible}
+#menu-overlay.is-open{opacity:1;visibility:visible}
+#menu-close{align-self:flex-end;flex-shrink:0;display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:14px 14px 4px;padding:0;background:transparent;border:0;color:#fff;cursor:pointer}
+#mobile-menu nav{display:flex;flex-direction:column;padding:0 24px 24px}
+#mobile-menu nav a{color:#fff;font-size:17px;font-weight:500;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);text-decoration:none}
+#mobile-menu nav a.active{color:#d92027}
+@media (min-width:1024px){#mobile-menu,#menu-overlay{display:none}}
+</style></head>
 <body class="bg-white text-brandBlack overflow-x-hidden">
 <!-- BEGIN: HeroSection -->
 <section class="hero-section relative flex flex-col justify-between bg-brandBlack text-white" id="home">
@@ -228,27 +238,16 @@
 </svg>
 <span>Call now</span>
 </a>
-<button aria-expanded="false" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-[8px] bg-white/10 hover:bg-white/20 text-white border border-white/15 transition-colors" id="mobile-menu-btn" type="button">
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-[8px] bg-white/10 hover:bg-white/20 text-white border border-white/15 transition-colors" id="mobile-menu-btn" type="button">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 </button>
 </div>
 </div>
-<!-- Mobile/Tablet Dropdown Menu -->
-<div class="hidden lg:hidden absolute top-full left-0 right-0 bg-brandBlack/95 backdrop-blur-md border-b border-white/15 px-[15px] sm:px-5 py-4" id="mobile-menu">
-<nav aria-label="Mobile Navigation" class="flex flex-col gap-3 text-[15px] font-medium">
-<a class="text-brandRed" href="#home">Home</a>
-<a class="text-white/90 hover:text-white" href="#about">About</a>
-<a class="text-white/90 hover:text-white" href="#services">Services</a>
-<a class="text-white/90 hover:text-white" href="#how-it-works">How it works</a>
-<a class="text-white/90 hover:text-white" href="#faq">FAQ</a>
-<a class="text-white/90 hover:text-white" href="#contact">Contact</a>
-</nav>
-</div>
 </header>
 <!-- Hero Content (Vertically Centered, Left-Aligned) -->
-<div class="relative z-20 flex-1 flex items-start pt-6 sm:pt-10 lg:items-center lg:pt-0">
+<div class="relative z-20 flex-1 flex items-center">
 <div class="container-main w-full">
 <div class="max-w-[640px]">
 <!-- Status Pill -->
@@ -1038,24 +1037,48 @@
 </div>
 </footer>
 <!-- END: FooterSection -->
+<!-- Mobile Sidebar -->
+<div id="menu-overlay"></div>
+<aside aria-label="Mobile menu" id="mobile-menu">
+<button aria-label="Close menu" id="menu-close" type="button">
+<svg aria-hidden="true" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"></path></svg>
+</button>
+<nav aria-label="Mobile Navigation">
+<a href="#home" class="active">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#how-it-works">How it works</a>
+<a href="#faq">FAQ</a>
+<a href="#contact">Contact</a>
+</nav>
+</aside>
 <!-- Mobile Navigation Toggle -->
 <script data-purpose="mobile-menu">
     (function () {
       const btn = document.getElementById('mobile-menu-btn');
       const menu = document.getElementById('mobile-menu');
-      if (!btn || !menu) return;
+      const overlay = document.getElementById('menu-overlay');
+      const closeBtn = document.getElementById('menu-close');
+      if (!btn || !menu || !overlay || !closeBtn) return;
 
-      btn.addEventListener('click', function () {
-        const isOpen = !menu.classList.contains('hidden');
-        menu.classList.toggle('hidden');
-        btn.setAttribute('aria-expanded', String(!isOpen));
+      function setOpen(open) {
+        menu.classList.toggle('is-open', open);
+        overlay.classList.toggle('is-open', open);
+        btn.setAttribute('aria-expanded', String(open));
+        document.documentElement.style.overflow = open ? 'hidden' : '';
+      }
+
+      btn.addEventListener('click', function () { setOpen(true); });
+      closeBtn.addEventListener('click', function () { setOpen(false); btn.focus(); });
+      overlay.addEventListener('click', function () { setOpen(false); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') setOpen(false);
       });
-
       menu.querySelectorAll('a').forEach(function (link) {
-        link.addEventListener('click', function () {
-          menu.classList.add('hidden');
-          btn.setAttribute('aria-expanded', 'false');
-        });
+        link.addEventListener('click', function () { setOpen(false); });
+      });
+      window.matchMedia('(min-width: 1024px)').addEventListener('change', function (e) {
+        if (e.matches) setOpen(false);
       });
     })();
   </script>
