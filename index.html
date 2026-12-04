@@ -73,6 +73,8 @@
       padding-bottom: 100px;
     }
 
+    @media (max-width: 767px) { body { font-size: 15px; line-height: 24px; } }
+
     .hero-section {
       height: 100vh;
       max-height: 100vh;
@@ -170,9 +172,9 @@
 <!-- Left-to-right dark gradient overlay for legibility -->
 <div class="absolute inset-0 z-10 bg-gradient-to-r from-[#0F0F10]/85 via-[#0F0F10]/55 to-transparent" style="background: linear-gradient(90deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 45%);"></div>
 <!-- Top Contact Bar (44px) -->
-<div class="relative z-20 h-[44px] bg-brandBlack/65 backdrop-blur-sm border-b border-white/10">
-<div class="container-main h-full flex items-center justify-between text-[14px] leading-[22px] text-white/90">
-<div class="flex items-center gap-6">
+<div class="relative z-20 h-[34px] sm:h-[44px] bg-brandBlack/65 backdrop-blur-sm border-b border-white/10">
+<div class="container-main h-full flex items-center justify-between text-[12px] leading-[18px] sm:text-[14px] sm:leading-[22px] text-white/90">
+<div class="flex items-center gap-4 sm:gap-6">
 <a class="flex items-center gap-2 hover:text-brandRed transition-colors" href="tel:+12534057760">
 <svg aria-hidden="true" class="w-4 h-4 text-brandRed shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -197,17 +199,17 @@
 </div>
 </div>
 <!-- Main Header (84px) -->
-<header class="relative z-30 h-[84px] border-b border-white/15">
-<div class="container-main h-full flex items-center justify-between gap-4">
+<header class="relative z-30 h-[64px] lg:h-[84px] border-b border-white/15">
+<div class="container-main h-full flex items-center justify-between gap-2 sm:gap-4">
 <!-- Logo -->
-<a aria-label="Redneck Express Home" class="flex items-center gap-3 shrink-0" href="#home">
-<span class="w-11 h-11 rounded-[10px] bg-brandRed flex items-center justify-center shadow-sm">
-<svg aria-hidden="true" class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<a aria-label="Redneck Express Home" class="flex items-center gap-2 lg:gap-3 shrink-0" href="#home">
+<span class="w-8 h-8 lg:w-11 lg:h-11 rounded-[8px] lg:rounded-[10px] bg-brandRed flex items-center justify-center shadow-sm">
+<svg aria-hidden="true" class="w-[18px] h-[18px] lg:w-6 lg:h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M3 16V9a1 1 0 011-1h8l3 4h4a2 2 0 012 2v2m-2 0h1m-4 0H9m-4 0H3m2 2a2 2 0 104 0 2 2 0 00-4 0zm10 0a2 2 0 104 0 2 2 0 00-4 0z" stroke-linecap="round" stroke-linejoin="round"></path>
 <path d="M12 8l4-4 3 3" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 </span>
-<span class="font-heading font-bold text-[20px] tracking-tight text-white">Redneck Express</span>
+<span class="font-heading font-bold text-[15px] sm:text-[17px] lg:text-[20px] tracking-tight text-white whitespace-nowrap">Redneck Express</span>
 </a>
 <!-- Desktop Navigation -->
 <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8 text-[15px] font-medium">
@@ -219,23 +221,23 @@
 <a class="text-white/85 hover:text-white transition-colors pb-1" href="#contact">Contact</a>
 </nav>
 <!-- Right CTA & Mobile Hamburger -->
-<div class="flex items-center gap-3">
-<a class="inline-flex items-center justify-center gap-2 bg-brandRed hover:bg-brandDarkRed text-white font-medium text-[15px] px-5 h-[48px] lg:h-[56px] rounded-[10px] transition-colors shrink-0" href="tel:+12534057760">
-<svg aria-hidden="true" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<div class="flex items-center gap-2 sm:gap-3">
+<a class="inline-flex items-center justify-center gap-2 bg-brandRed hover:bg-brandDarkRed text-white font-medium text-[13px] sm:text-[14px] lg:text-[15px] px-3 sm:px-4 lg:px-5 h-[36px] sm:h-[40px] lg:h-[56px] rounded-[8px] lg:rounded-[10px] transition-colors shrink-0 whitespace-nowrap" href="tel:+12534057760">
+<svg aria-hidden="true" class="hidden sm:block w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 <span>Call now</span>
 </a>
-<button aria-expanded="false" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-12 h-12 rounded-[10px] bg-white/10 hover:bg-white/20 text-white border border-white/15 transition-colors" id="mobile-menu-btn" type="button">
-<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<button aria-expanded="false" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-[8px] bg-white/10 hover:bg-white/20 text-white border border-white/15 transition-colors" id="mobile-menu-btn" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 </button>
 </div>
 </div>
 <!-- Mobile/Tablet Dropdown Menu -->
-<div class="hidden lg:hidden absolute top-[84px] left-0 right-0 bg-brandBlack/95 backdrop-blur-md border-b border-white/15 px-6 py-5" id="mobile-menu">
-<nav aria-label="Mobile Navigation" class="flex flex-col gap-4 text-[16px] font-medium">
+<div class="hidden lg:hidden absolute top-full left-0 right-0 bg-brandBlack/95 backdrop-blur-md border-b border-white/15 px-[15px] sm:px-5 py-4" id="mobile-menu">
+<nav aria-label="Mobile Navigation" class="flex flex-col gap-3 text-[15px] font-medium">
 <a class="text-brandRed" href="#home">Home</a>
 <a class="text-white/90 hover:text-white" href="#about">About</a>
 <a class="text-white/90 hover:text-white" href="#services">Services</a>
@@ -246,34 +248,34 @@
 </div>
 </header>
 <!-- Hero Content (Vertically Centered, Left-Aligned) -->
-<div class="relative z-20 flex-1 flex items-center">
+<div class="relative z-20 flex-1 flex items-start pt-6 sm:pt-10 lg:items-center lg:pt-0">
 <div class="container-main w-full">
 <div class="max-w-[640px]">
 <!-- Status Pill -->
-<div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 text-[14px] font-medium text-white mb-6">
+<div class="inline-flex items-center gap-2.5 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 text-[12px] sm:text-[14px] font-medium text-white mb-4 sm:mb-6">
 <span class="w-2.5 h-2.5 rounded-full bg-brandRed"></span>
 <span>Open 24 hours</span>
 </div>
 <!-- H1 -->
-<h1 class="font-heading font-bold text-[30px] leading-[36px] sm:text-[40px] sm:leading-[46px] lg:text-[52px] lg:leading-[58px] text-white mb-5">Towing and vehicle<br>recovery in Tacoma</h1>
+<h1 class="font-heading font-bold text-[26px] leading-[32px] sm:text-[34px] sm:leading-[40px] md:text-[40px] md:leading-[46px] lg:text-[52px] lg:leading-[58px] text-white mb-3 sm:mb-5">Towing and vehicle<br>recovery in Tacoma</h1>
 <!-- Supporting Line -->
-<p class="text-[17px] leading-[28px] text-white/80 mb-8 max-w-[540px]" style="font-size: 18px; margin-bottom: 24px;">
+<p class="text-[14px] leading-[22px] sm:text-[16px] sm:leading-[26px] lg:text-[18px] lg:leading-[28px] text-white/80 mb-4 sm:mb-5 lg:mb-6 max-w-[540px]">
             Owner-operated towing and recovery. Call any time, day or night.
           </p>
 <!-- Action Buttons -->
-<div class="flex flex-wrap items-center gap-4 mb-8" style="margin-bottom: 24px;">
-<a class="inline-flex items-center justify-center gap-2.5 bg-brandRed hover:bg-brandDarkRed text-white font-medium text-[16px] px-7 h-[56px] rounded-[10px] transition-colors" href="tel:+12534057760" style="height: 52px;">
-<svg aria-hidden="true" class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<div class="flex flex-wrap items-center gap-2 sm:gap-4 mb-4 sm:mb-5 lg:mb-6">
+<a class="inline-flex items-center justify-center gap-2.5 bg-brandRed hover:bg-brandDarkRed text-white font-medium text-[14px] lg:text-[16px] px-4 sm:px-6 lg:px-7 h-[42px] sm:h-[46px] lg:h-[52px] rounded-[10px] transition-colors" href="tel:+12534057760">
+<svg aria-hidden="true" class="w-4 h-4 lg:w-5 lg:h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
-<span>Call +1 253-405-7760</span>
+<span class="lg:hidden">Call now</span><span class="hidden lg:inline">Call +1 253-405-7760</span>
 </a>
-<a class="inline-flex items-center justify-center px-7 h-[56px] rounded-[10px] border border-white/60 hover:border-white hover:bg-white/10 text-white font-medium text-[16px] transition-colors" href="#contact" style="height: 52px;">
+<a class="inline-flex items-center justify-center px-4 sm:px-6 lg:px-7 h-[42px] sm:h-[46px] lg:h-[52px] rounded-[10px] border border-white/60 hover:border-white hover:bg-white/10 text-white font-medium text-[14px] lg:text-[16px] transition-colors" href="#contact">
               Request a quote
             </a>
 </div>
 <!-- 3 Quick Facts -->
-<div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-[14px] leading-[22px] text-white/90">
+<div class="hidden sm:flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] leading-[20px] lg:text-[14px] lg:leading-[22px] text-white/90">
 <div class="flex items-center gap-2">
 <svg aria-hidden="true" class="w-4 h-4 text-brandRed shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -316,7 +318,7 @@
 </div>
 <!-- Red Overlapping Badge (Bottom Left) -->
 <div class="relative sm:absolute sm:bottom-0 sm:left-4 z-20 mt-4 sm:mt-0 bg-brandRed text-white rounded-[16px] px-6 py-4 shadow-card inline-flex flex-col">
-<span class="font-heading font-bold text-[20px] leading-[26px]">Open 24 hours</span>
+<span class="font-heading font-bold text-[17px] sm:text-[20px] leading-[24px] sm:leading-[26px]">Open 24 hours</span>
 <span class="text-[14px] leading-[20px] text-white/90">Owner-operated</span>
 </div>
 <!-- Small Inset Photo (#3) (Bottom Right) -->
@@ -334,10 +336,10 @@
 <span class="w-6 h-[2px] bg-brandRed"></span>
 <span>About Redneck Express</span>
 </div>
-<h2 class="font-heading font-bold text-[30px] leading-[38px] lg:text-[44px] lg:leading-[52px] text-brandBlack mb-5">
+<h2 class="font-heading font-bold text-[24px] leading-[32px] sm:text-[28px] sm:leading-[36px] md:text-[34px] md:leading-[42px] lg:text-[44px] lg:leading-[52px] text-brandBlack mb-5">
             Direct, local towing you can count on
           </h2>
-<p class="text-[17px] leading-[28px] text-brandGrey mb-8">
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] lg:text-[17px] lg:leading-[28px] text-brandGrey mb-6 lg:mb-8">
             Redneck Express is a locally run, one-man operation in Tacoma. It handles towing, repossession, recovery of collateral, vehicle recovery and transportation, day or night. You deal directly with the owner.
           </p>
 <!-- Three Feature Boxes -->
@@ -401,7 +403,7 @@
 <span class="w-6 h-[2px] bg-brandRed"></span>
 <span>Our services</span>
 </div>
-<h2 class="font-heading font-bold text-[30px] leading-[38px] lg:text-[44px] lg:leading-[52px] text-brandBlack">
+<h2 class="font-heading font-bold text-[24px] leading-[32px] sm:text-[28px] sm:leading-[36px] md:text-[34px] md:leading-[42px] lg:text-[44px] lg:leading-[52px] text-brandBlack">
             Towing and recovery services
           </h2>
 </div>
@@ -438,8 +440,8 @@
 </div>
 <div class="pt-11 pb-7 px-6 text-center flex-1 flex flex-col justify-between">
 <div>
-<h3 class="font-heading font-bold text-[22px] leading-[30px] text-brandBlack mb-2.5">Towing</h3>
-<p class="text-[15px] leading-[24px] text-brandGrey mb-5">
+<h3 class="font-heading font-bold text-[18px] leading-[26px] sm:text-[20px] sm:leading-[28px] lg:text-[22px] lg:leading-[30px] text-brandBlack mb-2.5">Towing</h3>
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-brandGrey mb-5">
                   Towing in Tacoma, day or night. Call to confirm your vehicle.
                 </p>
 </div>
@@ -467,8 +469,8 @@
 </div>
 <div class="pt-11 pb-7 px-6 text-center flex-1 flex flex-col justify-between">
 <div>
-<h3 class="font-heading font-bold text-[22px] leading-[30px] text-brandBlack mb-2.5">Repossession</h3>
-<p class="text-[15px] leading-[24px] text-brandGrey mb-5">
+<h3 class="font-heading font-bold text-[18px] leading-[26px] sm:text-[20px] sm:leading-[28px] lg:text-[22px] lg:leading-[30px] text-brandBlack mb-2.5">Repossession</h3>
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-brandGrey mb-5">
                   Repossession service handled by the owner. Call to discuss your needs.
                 </p>
 </div>
@@ -493,8 +495,8 @@
 </div>
 <div class="pt-11 pb-7 px-6 text-center flex-1 flex flex-col justify-between">
 <div>
-<h3 class="font-heading font-bold text-[22px] leading-[30px] text-brandBlack mb-2.5">Recovery of Collateral</h3>
-<p class="text-[15px] leading-[24px] text-brandGrey mb-5">
+<h3 class="font-heading font-bold text-[18px] leading-[26px] sm:text-[20px] sm:leading-[28px] lg:text-[22px] lg:leading-[30px] text-brandBlack mb-2.5">Recovery of Collateral</h3>
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-brandGrey mb-5">
                   Collateral recovery and secure transport. Call to discuss your needs.
                 </p>
 </div>
@@ -522,8 +524,8 @@
 </div>
 <div class="pt-11 pb-7 px-6 text-center flex-1 flex flex-col justify-between">
 <div>
-<h3 class="font-heading font-bold text-[22px] leading-[30px] text-brandBlack mb-2.5">Vehicle Recovery</h3>
-<p class="text-[15px] leading-[24px] text-brandGrey mb-5">
+<h3 class="font-heading font-bold text-[18px] leading-[26px] sm:text-[20px] sm:leading-[28px] lg:text-[22px] lg:leading-[30px] text-brandBlack mb-2.5">Vehicle Recovery</h3>
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-brandGrey mb-5">
                   Stuck or off the road? Call us and we will come to you.
                 </p>
 </div>
@@ -552,8 +554,8 @@
 </div>
 <div class="pt-11 pb-7 px-6 text-center flex-1 flex flex-col justify-between">
 <div>
-<h3 class="font-heading font-bold text-[22px] leading-[30px] text-brandBlack mb-2.5">Transportation</h3>
-<p class="text-[15px] leading-[24px] text-brandGrey mb-5">
+<h3 class="font-heading font-bold text-[18px] leading-[26px] sm:text-[20px] sm:leading-[28px] lg:text-[22px] lg:leading-[30px] text-brandBlack mb-2.5">Transportation</h3>
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-brandGrey mb-5">
                   Vehicle transportation from pickup to drop-off. Call for details.
                 </p>
 </div>
@@ -588,22 +590,22 @@
 <div class="grid grid-cols-2 gap-4">
 <div class="bg-white/5 border border-white/10 rounded-[16px] p-5">
 <div class="w-8 h-[3px] bg-brandRed mb-3"></div>
-<div class="font-heading font-bold text-[28px] leading-[34px] text-white mb-1">24/7</div>
+<div class="font-heading font-bold text-[22px] sm:text-[28px] leading-[30px] sm:leading-[34px] text-white mb-1">24/7</div>
 <div class="text-[14px] leading-[22px] text-white/70">Always open</div>
 </div>
 <div class="bg-white/5 border border-white/10 rounded-[16px] p-5">
 <div class="w-8 h-[3px] bg-brandRed mb-3"></div>
-<div class="font-heading font-bold text-[24px] sm:text-[28px] leading-[34px] text-white mb-1">Cash and cards</div>
+<div class="font-heading font-bold text-[20px] sm:text-[28px] leading-[28px] sm:leading-[34px] text-white mb-1">Cash and cards</div>
 <div class="text-[14px] leading-[22px] text-white/70">Accepted</div>
 </div>
 <div class="bg-white/5 border border-white/10 rounded-[16px] p-5">
 <div class="w-8 h-[3px] bg-brandRed mb-3"></div>
-<div class="font-heading font-bold text-[24px] sm:text-[28px] leading-[34px] text-white mb-1">Tacoma, WA</div>
+<div class="font-heading font-bold text-[20px] sm:text-[28px] leading-[28px] sm:leading-[34px] text-white mb-1">Tacoma, WA</div>
 <div class="text-[14px] leading-[22px] text-white/70">Local service</div>
 </div>
 <div class="bg-white/5 border border-white/10 rounded-[16px] p-5">
 <div class="w-8 h-[3px] bg-brandRed mb-3"></div>
-<div class="font-heading font-bold text-[28px] leading-[34px] text-white mb-1">1 owner</div>
+<div class="font-heading font-bold text-[22px] sm:text-[28px] leading-[30px] sm:leading-[34px] text-white mb-1">1 owner</div>
 <div class="text-[14px] leading-[22px] text-white/70">You talk to the person doing the job</div>
 </div>
 </div>
@@ -614,10 +616,10 @@
 <span class="w-6 h-[2px] bg-brandRed"></span>
 <span>Why choose us</span>
 </div>
-<h2 class="font-heading font-bold text-[30px] leading-[38px] lg:text-[44px] lg:leading-[52px] text-white mb-5">
+<h2 class="font-heading font-bold text-[24px] leading-[32px] sm:text-[28px] sm:leading-[36px] md:text-[34px] md:leading-[42px] lg:text-[44px] lg:leading-[52px] text-white mb-5">
             Straightforward service from the owner
           </h2>
-<p class="text-[17px] leading-[28px] text-white/70 mb-8">
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] lg:text-[17px] lg:leading-[28px] text-white/70 mb-6 lg:mb-8">
             When you call Redneck Express, you speak directly with the person doing the job.
           </p>
 <!-- 2x2 List with Red Icons -->
@@ -667,7 +669,7 @@
 </span>
 <div>
 <p class="text-[14px] leading-[20px] text-white/70">Need a truck right now?</p>
-<a class="font-heading font-bold text-[20px] leading-[26px] text-white hover:text-brandRed transition-colors" href="tel:+12534057760">
+<a class="font-heading font-bold text-[17px] sm:text-[20px] leading-[24px] sm:leading-[26px] text-white hover:text-brandRed transition-colors" href="tel:+12534057760">
                 +1 253-405-7760
               </a>
 </div>
@@ -687,7 +689,7 @@
 <span>How it works</span>
 <span class="w-6 h-[2px] bg-brandRed"></span>
 </div>
-<h2 class="font-heading font-bold text-[30px] leading-[38px] lg:text-[44px] lg:leading-[52px] text-brandBlack">
+<h2 class="font-heading font-bold text-[24px] leading-[32px] sm:text-[28px] sm:leading-[36px] md:text-[34px] md:leading-[42px] lg:text-[44px] lg:leading-[52px] text-brandBlack">
           Four steps from call to delivery
         </h2>
 </div>
@@ -701,8 +703,8 @@
 <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 </div>
-<h3 class="font-heading font-bold text-[22px] leading-[30px] mb-2.5">Call or message</h3>
-<p class="text-[15px] leading-[24px] text-white/75">
+<h3 class="font-heading font-bold text-[18px] leading-[26px] sm:text-[20px] sm:leading-[28px] lg:text-[22px] lg:leading-[30px] mb-2.5">Call or message</h3>
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-white/75">
             Call +1 253-405-7760 or send a request, any time of day.
           </p>
 </div>
@@ -715,8 +717,8 @@
 <circle cx="12" cy="11" r="2.5"></circle>
 </svg>
 </div>
-<h3 class="font-heading font-bold text-[22px] leading-[30px] mb-2.5">Share your location</h3>
-<p class="text-[15px] leading-[24px] text-brandGrey">
+<h3 class="font-heading font-bold text-[18px] leading-[26px] sm:text-[20px] sm:leading-[28px] lg:text-[22px] lg:leading-[30px] mb-2.5">Share your location</h3>
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-brandGrey">
             Tell us where the vehicle is and what needs to be moved.
           </p>
 </div>
@@ -728,8 +730,8 @@
 <path d="M3 16V9a1 1 0 011-1h8l3 4h4a2 2 0 012 2v2m-2 0h1m-4 0H9m-4 0H3m2 2a2 2 0 104 0 2 2 0 00-4 0zm10 0a2 2 0 104 0 2 2 0 00-4 0z" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 </div>
-<h3 class="font-heading font-bold text-[22px] leading-[30px] mb-2.5">Truck is sent</h3>
-<p class="text-[15px] leading-[24px] text-brandGrey">
+<h3 class="font-heading font-bold text-[18px] leading-[26px] sm:text-[20px] sm:leading-[28px] lg:text-[22px] lg:leading-[30px] mb-2.5">Truck is sent</h3>
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-brandGrey">
             The tow truck heads to your pickup spot.
           </p>
 </div>
@@ -741,8 +743,8 @@
 <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 </div>
-<h3 class="font-heading font-bold text-[22px] leading-[30px] mb-2.5">Vehicle is delivered</h3>
-<p class="text-[15px] leading-[24px] text-brandGrey">
+<h3 class="font-heading font-bold text-[18px] leading-[26px] sm:text-[20px] sm:leading-[28px] lg:text-[22px] lg:leading-[30px] mb-2.5">Vehicle is delivered</h3>
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-brandGrey">
             Your vehicle is dropped off at your chosen destination.
           </p>
 </div>
@@ -752,7 +754,7 @@
 <!-- END: HowItWorksSection -->
 <!-- BEGIN: TickerSection -->
 <div aria-label="Services Ticker" class="w-full h-[72px] bg-brandBlack text-white overflow-hidden flex items-center">
-<div class="ticker-track font-heading font-bold text-[18px] uppercase tracking-wide whitespace-nowrap">
+<div class="ticker-track font-heading font-bold text-[14px] sm:text-[16px] lg:text-[18px] uppercase tracking-wide whitespace-nowrap">
 <!-- First set -->
 <div class="flex items-center gap-8 px-4">
 <span>TOWING</span><span class="w-2 h-2 rounded-full bg-brandRed inline-block"></span>
@@ -794,14 +796,14 @@
 <span class="w-6 h-[2px] bg-brandRed"></span>
 <span>Common questions</span>
 </div>
-<h2 class="font-heading font-bold text-[30px] leading-[38px] lg:text-[44px] lg:leading-[52px] text-brandBlack mb-8">
+<h2 class="font-heading font-bold text-[24px] leading-[32px] sm:text-[28px] sm:leading-[36px] md:text-[34px] md:leading-[42px] lg:text-[44px] lg:leading-[52px] text-brandBlack mb-8">
             Frequently asked questions
           </h2>
 <div class="space-y-4" id="faq-accordion">
 <!-- FAQ 1 (Open by default) -->
 <div class="faq-item is-open bg-white border border-brandBorder rounded-[16px] p-5 sm:p-6">
 <button aria-expanded="true" class="faq-trigger w-full flex items-center justify-between gap-4 text-left" type="button">
-<span class="font-heading font-semibold text-[18px] leading-[26px] text-brandBlack">What areas do you cover?</span>
+<span class="font-heading font-semibold text-[15px] leading-[22px] sm:text-[17px] sm:leading-[24px] lg:text-[18px] lg:leading-[26px] text-brandBlack">What areas do you cover?</span>
 <span class="faq-icon w-9 h-9 rounded-[8px] bg-brandRed text-white flex items-center justify-center shrink-0">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
 <path d="M5 12h14" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -815,7 +817,7 @@
 <!-- FAQ 2 -->
 <div class="faq-item bg-white border border-brandBorder rounded-[16px] p-5 sm:p-6">
 <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between gap-4 text-left" type="button">
-<span class="font-heading font-semibold text-[18px] leading-[26px] text-brandBlack">Are you open at night?</span>
+<span class="font-heading font-semibold text-[15px] leading-[22px] sm:text-[17px] sm:leading-[24px] lg:text-[18px] lg:leading-[26px] text-brandBlack">Are you open at night?</span>
 <span class="faq-icon w-9 h-9 rounded-[8px] bg-brandRed text-white flex items-center justify-center shrink-0">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
 <path d="M12 5v14m-7-7h14" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -829,7 +831,7 @@
 <!-- FAQ 3 -->
 <div class="faq-item bg-white border border-brandBorder rounded-[16px] p-5 sm:p-6">
 <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between gap-4 text-left" type="button">
-<span class="font-heading font-semibold text-[18px] leading-[26px] text-brandBlack">How do I pay?</span>
+<span class="font-heading font-semibold text-[15px] leading-[22px] sm:text-[17px] sm:leading-[24px] lg:text-[18px] lg:leading-[26px] text-brandBlack">How do I pay?</span>
 <span class="faq-icon w-9 h-9 rounded-[8px] bg-brandRed text-white flex items-center justify-center shrink-0">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
 <path d="M12 5v14m-7-7h14" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -843,7 +845,7 @@
 <!-- FAQ 4 -->
 <div class="faq-item bg-white border border-brandBorder rounded-[16px] p-5 sm:p-6">
 <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between gap-4 text-left" type="button">
-<span class="font-heading font-semibold text-[18px] leading-[26px] text-brandBlack">What should I tell you when I call?</span>
+<span class="font-heading font-semibold text-[15px] leading-[22px] sm:text-[17px] sm:leading-[24px] lg:text-[18px] lg:leading-[26px] text-brandBlack">What should I tell you when I call?</span>
 <span class="faq-icon w-9 h-9 rounded-[8px] bg-brandRed text-white flex items-center justify-center shrink-0">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
 <path d="M12 5v14m-7-7h14" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -857,7 +859,7 @@
 <!-- FAQ 5 -->
 <div class="faq-item bg-white border border-brandBorder rounded-[16px] p-5 sm:p-6">
 <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between gap-4 text-left" type="button">
-<span class="font-heading font-semibold text-[18px] leading-[26px] text-brandBlack">What can you tow?</span>
+<span class="font-heading font-semibold text-[15px] leading-[22px] sm:text-[17px] sm:leading-[24px] lg:text-[18px] lg:leading-[26px] text-brandBlack">What can you tow?</span>
 <span class="faq-icon w-9 h-9 rounded-[8px] bg-brandRed text-white flex items-center justify-center shrink-0">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
 <path d="M12 5v14m-7-7h14" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -892,7 +894,7 @@
 <span class="w-6 h-[2px] bg-white"></span>
 <span>Book or quote</span>
 </div>
-<h2 class="font-heading font-bold text-[30px] leading-[38px] lg:text-[44px] lg:leading-[52px] text-white mb-8">
+<h2 class="font-heading font-bold text-[24px] leading-[32px] sm:text-[28px] sm:leading-[36px] md:text-[34px] md:leading-[42px] lg:text-[44px] lg:leading-[52px] text-white mb-8">
             Request a tow or a quote
           </h2>
 <form class="space-y-5" id="booking-form">
@@ -965,15 +967,15 @@
 <path d="M3 16V9a1 1 0 011-1h8l3 4h4a2 2 0 012 2v2m-2 0h1m-4 0H9m-4 0H3m2 2a2 2 0 104 0 2 2 0 00-4 0zm10 0a2 2 0 104 0 2 2 0 00-4 0z" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 </span>
-<span class="font-heading font-bold text-[20px] text-white">Redneck Express</span>
+<span class="font-heading font-bold text-[17px] lg:text-[20px] text-white">Redneck Express</span>
 </a>
-<p class="text-[15px] leading-[24px] text-white/70">
+<p class="text-[14px] leading-[22px] sm:text-[15px] sm:leading-[24px] text-white/70">
             Solo owner-operated towing and recovery in Tacoma, WA. Open 24 hours.
           </p>
 </div>
 <!-- Column 2: Quick links -->
 <div>
-<h3 class="font-heading font-bold text-[18px] text-white mb-5">Quick links</h3>
+<h3 class="font-heading font-bold text-[16px] sm:text-[18px] text-white mb-4 sm:mb-5">Quick links</h3>
 <ul class="space-y-3 text-[15px] text-white/70">
 <li><a class="hover:text-white transition-colors" href="#home">Home</a></li>
 <li><a class="hover:text-white transition-colors" href="#about">About</a></li>
@@ -985,7 +987,7 @@
 </div>
 <!-- Column 3: Our services -->
 <div>
-<h3 class="font-heading font-bold text-[18px] text-white mb-5">Our services</h3>
+<h3 class="font-heading font-bold text-[16px] sm:text-[18px] text-white mb-4 sm:mb-5">Our services</h3>
 <ul class="space-y-3 text-[15px] text-white/70">
 <li><a class="hover:text-white transition-colors" href="#services">Towing</a></li>
 <li><a class="hover:text-white transition-colors" href="#services">Repossession</a></li>
@@ -996,7 +998,7 @@
 </div>
 <!-- Column 4: Contact info -->
 <div>
-<h3 class="font-heading font-bold text-[18px] text-white mb-5">Contact info</h3>
+<h3 class="font-heading font-bold text-[16px] sm:text-[18px] text-white mb-4 sm:mb-5">Contact info</h3>
 <ul class="space-y-4 text-[15px] text-white/75">
 <li class="flex items-start gap-3">
 <svg aria-hidden="true" class="w-5 h-5 text-brandRed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
